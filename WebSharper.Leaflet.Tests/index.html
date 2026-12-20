@@ -5,10 +5,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="Content/WebSharper.Leaflet.Tests.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
     <script type="text/javascript" src="Content/WebSharper.Leaflet.Tests.head.js"></script>
+    <!-- the bundle imports this npm package by name -->
+    <script type="importmap">
+        { "imports": { "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/+esm" } }
+    </script>
 </head>
 <body>
     <div id="main"></div>
-    <script type="text/javascript" src="Content/WebSharper.Leaflet.Tests.min.js"></script>
+    <script type="module" src="Content/WebSharper.Leaflet.Tests.min.js"></script>
 </body>
 </html>
